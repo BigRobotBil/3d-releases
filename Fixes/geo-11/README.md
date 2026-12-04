@@ -5,6 +5,7 @@ Fixes:
 - [The MISSING: J.J. Macfield and the Island of Memories](./Missing-JJ/README.md)
 - [Natsuki Chronicles](./Natsuki-Chronicles/README.md)
 - [Pac-Man Championship Edition 2](./Pac-Man-CE2/README.md)
+- [Paranormasight](./Paranormasight/README.md)
 - [Phoenix Wright: Ace Attorney Trilogy](./Ace-Attorney-Trilogy-1/README.md)
 - [RefRain -prism memories-](./RefRain/README.md)
 - [Studio System: Guardian Angel](./StudioSystem-GuardianAngel/README.md)

@@ -161,6 +161,7 @@ Fixes I have created that use this:
 - [Devotion](../../../Fixes/geo-11/Devotion/README.md)
 - [The Missing](../../../Fixes/geo-11/Missing-JJ/README.md)
 - [Pac-Man Championship Edition 2](../../../Fixes/geo-11/Pac-Man-CE2/README.md)
+- [Paranormasight](../../../Fixes/geo-11/Paranormasight/README.md)
 - [RefRain - prism memories -](../../../Fixes/geo-11/RefRain/README.md)
 - [Studio System: Guardian Angel](../../../Fixes/geo-11/StudioSystem-GuardianAngel/README.md)
 - [Valkryia Chronicles](../../../Fixes/geo-11/Valkyria-Chronicles/README.md)
