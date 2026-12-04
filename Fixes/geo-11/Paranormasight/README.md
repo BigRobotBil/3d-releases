@@ -1,5 +1,7 @@
 # _Paranormasight: The Seven Mysteries of Honjo_ - geo-11 Stereoscopic 3D Fix
 
+ _If you want to see the journey it took to get to this point, please [start here](../../../tutorials/paranormasight-1/README.md)_
+
 - [Changelog](#changelog)
 - [General](#general)
 - [Instructions](#instructions)
@@ -92,6 +94,13 @@ The following key/controller bindings are active:
   - Header: `KeyPauseToggle`
   - `0` (in the number row)
 
+If you would like to permenantly change the pause icon to always be off on startup, please edit the following variable under the `[Constants]` section to be `1` instead of `0`:
+
+```ini
+; Pause toggle
+w20=0
+```
+
 
 Key bindings can be adjusted by editing the relevant sections in the `d3dx.ini` file.
 
@@ -100,7 +109,7 @@ Key bindings can be adjusted by editing the relevant sections in the `d3dx.ini` 
 
 ## Fixed Items and Issues
 
-_PARANORMASIGHT_ generally works without too many problems. The main issues arise when large textures are displayed on screen, and they get split in places they shouldn't.
+_PARANORMASIGHT_ generally works without too many problems. The main issues arise when large textures are displayed on screen, and they get split in places they shouldn't. Other issues include textures appearing at a bad depth. I played through the game with a depth of `20` and a convergence of `.50`. The other values in the presets I found are _generally_ fine, but during sections where characters are close to the screen, it can get hard to look at.
 
 Fixes the following:
 - Characters that are "far away" are blurred, and this blurring breaks, causing characters to phase into themselves
@@ -110,9 +119,10 @@ Fixes the following:
 Remaining issues:
 - The game has characters get _very_ close to the screen during interactions, to the point where characters will be borderline 1:1 with screen depth and sometimes in front of the screen. This can make the text hard to read
   - The HUD pop out and killing the 3D via the hotkeys can mitigate this issue, depending on your level of tolerance. Try both to see what you're liking is when this occurs
-- Playing at a convergence at or above `1.0` will break many things in the game, and isn't recommended
+- Playing at a convergence at or above `1.0` will break many things in the game, and isn't recommended. The presets max out at `.75`, which I found to be tolerable
 - If using the toggle to pop-out the text, this will carry over on some choices/screens where not everything will be popped out correctly
   - I attempted to kill the 3D in as many of the screens as I could, but there were some that I couldn't find a good flag for (for example, the Files/Persons of Interests)
+  - Choice options do not have their background's pop out, unfortunately
 
 An issue you may come across is that the "game over" screen (where you speak with The Storyteller in front of a television after dying in a scene) sometimes does not appear. There is still text to advance through and read, so you are not softlocked. This appears to happen in the normal game without geo-11 applied, and isn't a side-effect of using the fix.
 

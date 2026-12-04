@@ -1,6 +1,6 @@
 # Blurs
 
-_Paranormasight_ makes use of one of my favorite subtles of "weird things in the background that you can kinda make out." It uses them throughout the game, but it also does it for "normal" stuff that you would expect to be slightly blurry. During the introduction to the game, you meet Yoko, and there's a scene where she's off in the background searching for something:
+_Paranormasight_ makes use of one of my favorite subtleties of "weird things in the background that you can kinda make out." It uses them throughout the game, but it also does it for "normal" stuff that you would expect to be slightly blurry. During the introduction to the game, you meet Yoko, and there's a scene where she's off in the background searching for something:
 
 <p align="center">
     <a href="figuringscreens_blurs/figuringscreens_yoko_baseline.webp"><img src="figuringscreens_blurs/figuringscreens_yoko_baseline.webp"></a>
@@ -16,7 +16,6 @@ This happens in other moments in the game as well, such as when Yakko is overhea
 
 <p align="center">
     <a href="figuringscreens_blurs/figuringscreens_yakko_distorted.webp"><img src="figuringscreens_blurs/figuringscreens_yakko_distorted.webp"></a>
-    <p align="center"><i>Look at the silhouette of the girl on the left</i></p>
 </p>
 
 Now, that isn't great. If we disable 3D completely, we can see that the effect is fine:
