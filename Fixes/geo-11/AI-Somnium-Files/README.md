@@ -35,7 +35,7 @@ Fix was created for the following build number of the game's executable:
 
 Fix was tested with the following version(s) of geo-11:
 
-- `v0.7.11`
+- `v0.7.15`
 
 If either of these items change due to updates, this fix may no longer work.  Any updates to this fix will be posted to [the repo](https://github.com/BigRobotBil/3d-releases/blob/main/Fixes/geo-11/AI-Somnium-Files/) it was downloaded from.
 
@@ -51,7 +51,7 @@ An Nvidia GPU was used to test/develop this fix.  Other brands are untested.
 
 ## Instructions
 
-- geo-11 `v0.7.11` is included in this archive
+- geo-11 `v0.7.15` is included in this archive
 
 Download the `7z` archive [included in this folder](./geo11_aisomniumfiles_1.0.7z).
 
@@ -62,9 +62,6 @@ Navigate to the game's executable `AI_TheSomniumFiles.exe`:
 Place all files within this archive in the same directory.  Meaning in the same folder as the game's main executable, you should now have `d3dx.ini`, `nvapi64.dll`, `ShaderFixes\`, etc.
 
 Adjust settings in-game or within the `d3dxdm.ini` to your liking, which includes the output method. By default, it is set to side-by-side output (`sbs`).
-
-> [!NOTE]
-> geo-11's `0.7.7` release (and up) includes native support for Simulated Reality monitors, like the Samsung Odyssey and Acer Spaital Labs. Use `simulated_reality` as the configuration option in the `d3dxdm.ini`. If this does not work, [3DGameBridge](https://github.com/JoeyAnthony/3DGameBridgeProjects) or [SRLoom](https://github.com/effcol/SR-Loom) can be used as alternatives for engaging the weave required for Simulated Reality monitors.
 
 ### Control Setup
 
@@ -89,6 +86,9 @@ Key bindings can be adjusted by editing the relevant sections in the `d3dx.ini` 
 > Please reference <a href="https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes">the list of Virtual Keycodes</a> for precise mapping
 
 ## Fixed Items and Issues
+
+Tested with the [SomniumFPSFix](https://github.com/wlfves/SomniumFPSFix)
+- You should likely install this, or [cap the framerate](https://www.pcgamingwiki.com/wiki/AI:_The_Somnium_Files#Issues_fixed)
 
 Fixes the following:
 - Practically everything (Universal Fix)
